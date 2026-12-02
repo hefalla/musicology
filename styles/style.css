@@ -11,7 +11,7 @@ body{
 }
 
 header{
-	padding: 15px 40px;
+	padding: 15px 80px;
 	background-color: #303030;
 	display: flex;
 	justify-content: space-between;
@@ -24,4 +24,46 @@ header img{
 
 .lupa{
 	height: 30px;
+}
+
+.hero{
+	background-image: url("../assets/images/background.png");
+	background-size: cover;
+	background-position: center;
+	min-height: 80vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	padding: 40px 80px;
+	color: #FFF;
+}
+
+.hero-content{
+	max-width: 500px;
+	font-size: 22px;
+}
+
+.hero-content h1{
+	font-weight: 500;
+	font-size: 80px;
+}
+
+.hero-content p{
+	padding-bottom: 20px;
+}
+
+.btn-reg{
+	font-family: "Oswald", sans-serif;
+	text-transform: uppercase;
+	font-size: 20px;
+	background-color: #ff6309;
+	border: none;
+	padding: 10px 60px;
+	display: inline-block;
+	color:#FFF;
+}
+
+.btn-reg:hover{
+	background-color:#FFF;
+	color:#ff6309;
 }
