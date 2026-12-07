@@ -22,6 +22,20 @@ header img{
 	height: 60px;
 }
 
+h2, h3, button{
+	font-family: "Oswald", sans-serif;
+	text-transform: uppercase;
+}
+
+button{
+	cursor: pointer;
+}
+
+button:hover{
+	background-color:#FFF;
+	color:#ff6309;
+}
+
 .lupa{
 	height: 30px;
 }
@@ -53,19 +67,12 @@ header img{
 }
 
 .btn-reg{
-	font-family: "Oswald", sans-serif;
-	text-transform: uppercase;
 	font-size: 20px;
 	background-color: #ff6309;
 	border: none;
 	padding: 10px 60px;
 	display: inline-block;
 	color:#FFF;
-}
-
-.btn-reg:hover{
-	background-color:#FFF;
-	color:#ff6309;
 }
 
 .dance-tour{
@@ -75,8 +82,6 @@ header img{
 }
 
 .dance-tour h2{
-	font-family: "Oswald", sans-serif;
-	text-transform: uppercase;
 	text-align: center;
 	font-size: 70px;
 	margin: 30px 0;
@@ -112,7 +117,6 @@ header img{
 }
 
 .card-info h3{
-	text-transform: uppercase;
 	font-size: 25px;
 	font-weight: 500;
 }
@@ -120,4 +124,63 @@ header img{
 .card-info p{
 	font-size: 18px;
 	margin: 20px 0;
+}
+
+.pricing{
+	background-color: #303030;
+	color: #FFF;
+	padding: 60px;
+}
+
+.pricing h2{
+	text-align: center;
+	font-size: 70px;
+	margin: 30px 0;
+}
+
+.pricing>p{
+	max-width: 850px;
+	margin: 30px auto;
+	text-align: center;
+	font-size: 28px;
+}
+
+.other-cards{
+	display: flex;
+	justify-content: space-between;
+}
+
+.pricing-card{
+	background-color: #ff6309;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+	border-radius: 6px;
+	padding: 20px;
+	max-width: 350px;
+}
+
+.pricing-card img{
+	max-width: 30%;
+}
+
+.pricing-card h3{
+	font-size: 25px;
+	font-weight: 500;
+}
+
+.pricing-card p{
+	text-align: center;
+}
+
+.pricing button{
+	width: 100%;
+	text-align: center;
+	border-radius: 3px;
+	border: none;
+	padding: 10px;
+	background-color: #303030;
+	color: #FFF;
+	font-size: 20px;
 }
