@@ -44,8 +44,8 @@ header img{
 }
 
 .hero-content h1{
-	font-weight: 500;
-	font-size: 80px;
+	font-weight: 400;
+	font-size: 100px;
 }
 
 .hero-content p{
@@ -66,4 +66,58 @@ header img{
 .btn-reg:hover{
 	background-color:#FFF;
 	color:#ff6309;
+}
+
+.dance-tour{
+	background-color: #ff6309;
+	color: #FFF;
+	padding: 60px;
+}
+
+.dance-tour h2{
+	font-family: "Oswald", sans-serif;
+	text-transform: uppercase;
+	text-align: center;
+	font-size: 70px;
+	margin: 30px 0;
+}
+
+.dance-tour>p{
+	max-width: 850px;
+	margin: 30px auto;
+	text-align: center;
+	font-size: 28px;
+}
+
+.cards-container{
+	display: flex;
+	justify-content: space-between;
+	/* gap: 30px; */
+	margin-top:70px;
+}
+
+.tour-card{
+	width: 350px;
+}
+
+.tour-card img{
+	display: block;
+	width: 100%;
+}
+
+.card-info{
+	background-color: #303030;
+	padding: 15px 0;
+	text-align: center;
+}
+
+.card-info h3{
+	text-transform: uppercase;
+	font-size: 25px;
+	font-weight: 500;
+}
+
+.card-info p{
+	font-size: 18px;
+	margin: 20px 0;
 }
