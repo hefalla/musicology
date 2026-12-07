@@ -8,6 +8,7 @@
 
 body{
 	font-family: "Montserrat", sans-serif;
+	line-height: 1.5;
 }
 
 header{
@@ -27,15 +28,6 @@ h2, h3, button{
 	text-transform: uppercase;
 }
 
-button{
-	cursor: pointer;
-}
-
-button:hover{
-	background-color:#FFF;
-	color:#ff6309;
-}
-
 .lupa{
 	height: 30px;
 }
@@ -44,7 +36,7 @@ button:hover{
 	background-image: url("../assets/images/background.png");
 	background-size: cover;
 	background-position: center;
-	min-height: 80vh;
+	min-height: 90vh;
 	display: flex;
 	flex-direction: column;
 	justify-content: flex-end;
@@ -155,9 +147,10 @@ button:hover{
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	gap: 20px;
+	justify-content: center;
+	gap: 15px;
 	border-radius: 6px;
-	padding: 20px;
+	padding: 40px 20px;
 	max-width: 350px;
 }
 
@@ -172,6 +165,7 @@ button:hover{
 
 .pricing-card p{
 	text-align: center;
+	font-size: 18px;
 }
 
 .pricing button{
@@ -183,4 +177,22 @@ button:hover{
 	background-color: #303030;
 	color: #FFF;
 	font-size: 20px;
+}
+
+button{
+	cursor: pointer;
+}
+
+button:hover{
+	background-color:#FFF;
+	color:#ff6309;
+}
+
+footer{
+	background-color: #ff6309;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 80px;
+	color: #FFF;
 }
